@@ -99,7 +99,18 @@ export default function CarManagement() {
   }
 
   const handleEdit = (car: Car) => {
-    setFormData(car)
+    setFormData({
+      name: car.name || "",
+      model: car.model || "",
+      year: car.year || new Date().getFullYear(),
+      price_per_day: car.price_per_day || 0,
+      category: car.category || "economy",
+      image_url: car.image_url || "",
+      description: car.description || "",
+      transmission: car.transmission || "automatic",
+      fuel_type: car.fuel_type || "petrol",
+      seats: car.seats || 5,
+    })
     setEditingId(car.id)
     setIsOpen(true)
   }

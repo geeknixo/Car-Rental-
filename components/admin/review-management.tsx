@@ -76,7 +76,12 @@ export default function ReviewManagement() {
   }
 
   const handleEdit = (review: Review) => {
-    setFormData(review)
+    setFormData({
+      name: review.name || "",
+      rating: review.rating || 5,
+      comment: review.comment || "",
+      image_url: review.image_url || "",
+    })
     setEditingId(review.id)
     setIsOpen(true)
   }

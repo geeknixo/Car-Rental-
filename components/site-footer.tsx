@@ -10,7 +10,7 @@ export default function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div>
-            <h4 className="font-semibold">AutoGo</h4>
+            <h4 className="font-semibold">Royal Car Rental</h4>
             <p className="mt-2 text-sm text-muted-foreground">Premium self-drive rentals for every journey.</p>
           </div>
 
@@ -47,7 +47,7 @@ export default function SiteFooter() {
                 <Phone className="h-4 w-4" aria-hidden="true" /> +1 (555) 123-4567
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4" aria-hidden="true" /> hello@autogo.com
+                <Mail className="h-4 w-4" aria-hidden="true" /> hello@royalcarrental.com
               </li>
             </ul>
             <div className="mt-4 flex items-center gap-3">
@@ -65,7 +65,7 @@ export default function SiteFooter() {
         </div>
 
         <div className="mt-8 border-t border-border/60 pt-6 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} AutoGo. All rights reserved.
+          © {new Date().getFullYear()} Royal Car Rental. All rights reserved.
         </div>
       </div>
     </footer>
